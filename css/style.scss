@@ -1,0 +1,97 @@
+@use "mixin" as m;
+@use "header";
+@use "top";
+@use "plan";
+@use "gallery";
+@use "news";
+@use "contact";
+@use "footer";
+
+* {
+    // border: rgb(145, 145, 145) 1px solid;
+}
+
+html {
+    font-size: 100%;
+}
+
+body {
+    color: #3c3c3c;
+    background-color: #fafafa;
+    font-size: 0.9rem;
+    line-height: 1.7;
+    font-family: 'Crimson Text', serif;
+}
+
+a {
+    display: inline-block;
+    color: #3c3c3c;
+    font-size: 1rem;
+    text-decoration: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+li {
+    list-style: none;
+}
+
+h2 {
+    font-size: 32px;
+}
+
+h3 {
+    font-size: 24px;
+}
+
+p {
+    font-size: 16px;
+}
+
+.container {
+    padding: 80px 32px 0 32px;
+
+    @include m.sp {
+        padding-top: 40px;
+    }
+}
+
+.wrapper {
+    width: 70%;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.site-title a {
+    display: block;
+}
+
+.pagination {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 40px;
+
+    li {
+        display: block;
+        margin-right: 16px;
+        padding: 8px 16px;
+
+        @include m.sp {
+            margin-right: 8px;
+            padding: 4px 8px;
+        }
+    }
+}
+
+
+/*
+フェード表示させる要素に使用するためのクラス
+*/
+.fadein {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 1s;
+}

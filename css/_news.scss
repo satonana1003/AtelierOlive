@@ -1,0 +1,37 @@
+@use "mixin" as m;
+
+/*-------------------------------------------
+NEWS
+-------------------------------------------*/
+
+#news {
+    .container {
+        padding-top: 40px;
+    }
+
+    .news {
+        width: 90%;
+    }
+
+    .news-list {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+        text-align: left;
+        padding-top: 32px;
+
+        @include m.sp {
+            grid-template-columns: 1fr;
+        }
+
+        img {
+            width: 100%;
+            padding-bottom: 16px;
+
+        }
+
+    }
+
+
+
+}

@@ -1,0 +1,41 @@
+@use "mixin" as m;
+
+/*-------------------------------------------
+フッター
+-------------------------------------------*/
+#footer {
+    text-align: center;
+    padding: 56px 32px 24px 16px;
+
+    @include m.sp {
+        font-size: 8px;
+        padding-top: 48px;
+    }
+
+    .site-title {
+        width: 40%
+    }
+
+    img {
+        max-width: 60%;
+        vertical-align: bottom;
+
+    }
+
+    .footer-flex {
+        display: flex;
+        align-items: center;
+        font-size: 1rem;
+        height: 120px;
+
+
+        .footer-list {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 280px;
+        }
+
+    }
+
+}

@@ -1,0 +1,164 @@
+@use "mixin" as m;
+
+
+/*-------------------------------------------
+ヘッダー
+-------------------------------------------*/
+// 固定
+#header {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    height: 100px;
+    padding: 16px 32px;
+    background-color: #fafafa;
+    box-shadow: 0px 10px 10px -6px rgba(0, 0, 0, 0.3);
+    position: fixed;
+    z-index: 10;
+
+    @include m.sp {
+        padding: 16px 24px;
+    }
+
+    img {
+
+        @include m.sp {
+            width: 100%;
+            height: 10vh;
+        }
+
+    }
+
+    .header-menu {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 1rem;
+    }
+
+    .header-list {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    li a {
+        display: block;
+        margin-right: 24px;
+
+        @include m.sp {
+            margin-right: 16px;
+        }
+    }
+}
+
+.toggle-btn {
+    width: 1rem;
+    height: 1rem;
+    transition: all 0.5s;
+    cursor: pointer;
+    z-index: 20;
+    position: relative;
+
+    span {
+        display: block;
+        position: absolute;
+        left: 0;
+        width: 100%;
+        height: 2px;
+        background-color: #3c3c3c;
+        border-radius: 4px;
+        transition: all 0.5s;
+
+        &:nth-child(1) {
+            top: 10%;
+        }
+
+        &:nth-child(2) {
+            top: 39%;
+        }
+
+        &:nth-child(3) {
+            top: 67%;
+        }
+    }
+}
+
+.open .toggle-btn span {
+    background-color: #fff;
+
+    /* １番目の線を中央に寄せて反時計回りに315度回転 */
+    &:nth-child(1) {
+        top: 50%;
+        // -webkit-transform:rotate(-315deg);
+        transform: rotate(-315deg);
+    }
+
+    &:nth-child(2) {
+        opacity: 0;
+    }
+
+    /* ３番目の線を中央に寄せて時計回りに315度回転 */
+    &:nth-child(3) {
+        top: 50%;
+        // -webkit-transform:rotate(315deg);
+        transform: rotate(315deg);
+    }
+}
+
+#mask {
+    display: none;
+    transition: all 0.5s;
+}
+
+.open #mask {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #000;
+    opacity: 0.8;
+    z-index: 10;
+    cursor: pointer;
+}
+
+.nav-menu {
+    position: fixed;
+    width: 300px;
+    top: 0;
+    left: -300px;
+    color: #fff;
+    padding: 40px;
+    padding-top: 100px;
+    margin: 0 auto;
+    transition: all .5s;
+    z-index: 20;
+    opacity: 0;
+
+    a {
+        color: #fff;
+    }
+
+    li {
+        margin-bottom: 14px;
+    }
+
+
+    .toggle-btn {
+        width: 30px;
+        height: 30px;
+        position: relative;
+        /*基準*/
+        cursor: pointer;
+        z-index: 20;
+    }
+
+
+}
+
+.open .nav-menu {
+    left: 0;
+    opacity: 1;
+}

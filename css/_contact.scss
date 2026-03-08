@@ -1,0 +1,71 @@
+@use "mixin" as m;
+
+/*-------------------------------------------
+CONTACT
+-------------------------------------------*/
+#contact {
+    padding: 50px 16px;
+
+    .form-item {
+        display: flex;
+
+        @include m.sp {
+            flex-direction: column;
+        }
+
+        dt {
+            width: 30%;
+
+            @include m.sp {
+                width: 100%;
+                margin-bottom: 8px;
+            }
+        }
+
+        dd {
+            width: 70%;
+
+            @include m.sp {
+                width: 100%;
+            }
+        }
+    }
+
+    .contact-info p {
+        margin-bottom: 30px;
+    }
+
+    .contact-form {
+        width: 70%;
+        margin: 0 auto;
+        margin-top: 72px;
+
+        input,
+        textarea {
+            width: 100%;
+            background-color: #fafafa;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: 1px solid #3c3c3c;
+        }
+
+        .button {
+            width: 200px;
+            margin: 0 auto;
+            margin-top: 40px;
+        }
+
+        .button input {
+            width: 200px;
+            color: #3c3c3c;
+            border: solid 2px #52895c;
+            padding: 12px 0;
+            margin-bottom: 0;
+        }
+
+        .button input:hover {
+            color: #fafafa;
+            background-color: #52895c;
+        }
+    }
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="utf-8">
+    <title>Atelier Olive</title>
+    <meta name="description" content="テキストテキストテキストテキストテキストテキストテキストテキスト">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="img/favicon.png">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header id="header">
+        <h1 class="site-title">
+            <a href="index.html"><img src="img/logo.svg" alt="logo"></a>
+        </h1>
+
+        <nav class="header-menu">
+            <ul class="header-list">
+                <li><a href="plan.html">PLAN</a></li>
+                <li><a href="contact.html">CONTACT</a></li>
+
+            </ul>
+
+            <div class="toggle-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="plan.html">PLAN</a></li>
+                    <li><a href="gallery.html">GALLERY</a></li>
+                    <li><a href="news.html">NEWS</a></li>
+                    <li><a href="https://www.instagram.com/" target="_blank">Instagram</a></li>
+
+                </ul>
+            </nav>
+            <div id="mask"></div>
+        </nav>
+    </header>
+
+    <main id="main">
+
+        <section id="contact" class="contact container">
+            <h2 class="section-title">CONTACT</h2>
+            <div class="contact-form">
+                <form action="#">
+                    <dl>
+                        <div class="form-item">
+                            <dt><label for="name">Name:</label></dt>
+                            <dd><input type="text" id="name" name="your-name"></dd>
+                        </div>
+                        <div class="form-item">
+
+                            <dt><label for="email">Mail:</label></dt>
+                            <dd><input type="email" id="email" name="your-email"></dd>
+                        </div>
+                        <div class="form-item">
+                            <dt><label for="message">Message:</label></dt>
+                            <dd><textarea id="message" name="your-message"></textarea></dd>
+                        </div>
+                    </dl>
+                    <div class="button"><input type="submit" value="SEND"></div>
+                </form>
+            </div>
+
+
+        </section>
+
+
+    </main>
+    <footer id="footer">
+        <div class="footer-flex">
+            <h1 class="site-title">
+                <a href="index.html"><img src="img/logo.svg" alt="Sneakers"></a>
+            </h1>
+            <ul class="footer-list">
+                <li><a href="plan.html">plan</a></li>
+                <li><a href="gallery.html">gallery</a></li>
+                <li><a href="news.html">news</a></li>
+                <li><a href="contact.html">contact</a></li>
+                <li><img src="img/inst-icon.jpg" alt="Instagram"></li>
+            </ul>
+
+        </div>
+        <small>&copy; 2026 Atelier Olive</small>
+    </footer>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="main.js"></script>
+
+
+</body>
+
+</html>
